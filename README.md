@@ -8,7 +8,7 @@ DevOps engineer in Cape Town. Learning in public: self-hosting, monitoring, CI/C
 
 🔄 **CI/CD:** `GitHub Actions` `GitLab` `Jenkins` `ArgoCD`
 
-📦 **Containers:** `Docker` `Kubernetes`
+📦 **Containers:** `Docker` `Kubernetes` `Helm`
 
 🤖 **AI:** `Claude Code`
 
