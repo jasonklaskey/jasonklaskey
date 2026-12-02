@@ -2,11 +2,7 @@
 
 DevOps engineer in Cape Town. Learning in public: self-hosting, monitoring, CI/CD and AI-assisted engineering.
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
+`Docker` `Kubernetes` `Terraform` `GitHub Actions` `Claude Code`
 
 ## 🎯 Currently
 
