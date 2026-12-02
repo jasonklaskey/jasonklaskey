@@ -33,8 +33,10 @@ DevOps engineer in Cape Town. Learning in public: self-hosting, monitoring, CI/C
 1. ☁️ AWS Certified AI Practitioner
 2. ☁️ AWS Certified Solutions Architect - Associate
 3. 🔄 AWS Certified DevOps Engineer - Professional
-4. ☸️ Kubernetes (CNCF)
+4. ☸️ Kubernetes and Cloud Native Associate (KCNA)
 5. 🏗️ HashiCorp Certified: Terraform Associate
+6. ☁️ Microsoft Azure Administrator (AZ-104)
+7. ☁️ Google Cloud Associate Cloud Engineer
 
 ## 🧰 Toolbox I'm exploring
 
