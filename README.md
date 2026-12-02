@@ -2,7 +2,15 @@
 
 DevOps engineer in Cape Town. Learning in public: self-hosting, monitoring, CI/CD and AI-assisted engineering.
 
-`Docker` `Kubernetes` `Terraform` `GitHub Actions` `Claude Code`
+☁️ **Cloud:** `AWS` `Azure` `GCP` `OpenStack`
+
+🏗️ **IaC and config:** `Terraform` `Terragrunt` `Ansible` `Puppet`
+
+🔄 **CI/CD:** `GitHub Actions` `GitLab` `Jenkins` `ArgoCD`
+
+📦 **Containers:** `Docker` `Kubernetes`
+
+🤖 **AI:** `Claude Code`
 
 ## 🎯 Currently
 
