@@ -23,6 +23,18 @@ DevOps engineer in Cape Town. Learning in public: self-hosting, monitoring, CI/C
 - 🔍 **Course Lens** (private): Turns Udemy and YouTube lectures into study notes and flashcards, with a Kanban study planner. Runs locally in Docker.
 - 🏗️ [terraform-docker-starter](https://github.com/jasonklaskey/terraform-docker-starter): Terraform manages an nginx container locally. A small infrastructure-as-code starter.
 - ⚙️ [github-actions-ci-demo](https://github.com/jasonklaskey/github-actions-ci-demo): CI pipeline that lints, tests and builds a Docker image for a small Python app.
+- 📦 [helm-chart-starter](https://github.com/jasonklaskey/helm-chart-starter): Minimal Helm chart for a small web app, linted in CI.
+- 🔧 [ansible-server-baseline](https://github.com/jasonklaskey/ansible-server-baseline): Ansible playbook for a safe server baseline: admin user, hardened SSH and a firewall.
+- 🌍 [terragrunt-multi-env](https://github.com/jasonklaskey/terragrunt-multi-env): Dev and staging from one shared Terraform module, wired with Terragrunt.
+- 📈 [monitoring-stack](https://github.com/jasonklaskey/monitoring-stack): Prometheus, Grafana and node-exporter with one `docker compose up`.
+
+## 🗺️ Certification roadmap
+
+1. ☁️ AWS Certified AI Practitioner
+2. ☁️ AWS Certified Solutions Architect - Associate
+3. 🔄 AWS Certified DevOps Engineer - Professional
+4. ☸️ Kubernetes (CNCF)
+5. 🏗️ HashiCorp Certified: Terraform Associate
 
 ## 🧰 Toolbox I'm exploring
 
